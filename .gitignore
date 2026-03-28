@@ -1,0 +1,31 @@
+# Byte-compiled / caching
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Environment files
+.env
+
+# Editor folders
+.vscode/
+.idea/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Misc
+*.log
+.DS_Store
+.mypy_cache/
